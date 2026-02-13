@@ -1,0 +1,120 @@
+// Colors
+export const COLORS = {
+  GREEN: 0x00ff41,
+  DARK_GREEN: 0x008f11,
+  RED: 0xff0040,
+  YELLOW: 0xffff00,
+  WHITE: 0xffffff,
+  BLACK: 0x000000,
+  BACKGROUND: 0x000000,
+};
+
+export const CSS_COLORS = {
+  GREEN: '#00ff41',
+  DARK_GREEN: '#008f11',
+  RED: '#ff0040',
+  YELLOW: '#ffff00',
+  WHITE: '#ffffff',
+};
+
+// Player
+export const PLAYER = {
+  MOVE_SPEED: 20,
+  TURN_SPEED: 1.8,
+  FIRE_COOLDOWN: 0.5,
+  START_LIVES: 3,
+  EXTRA_LIFE_SCORE: 15000,
+  HEIGHT: 2.5,
+  RADIUS: 2,
+};
+
+// Shells
+export const SHELL = {
+  SPEED: 80,
+  LIFETIME: 3,
+  RADIUS: 0.3,
+};
+
+// Enemies
+export const ENEMY = {
+  TANK_SPEED: 10,
+  TANK_TURN_SPEED: 1.2,
+  TANK_FIRE_COOLDOWN: 2.5,
+  TANK_RADIUS: 3,
+  TANK_HP: 1,
+  TANK_SCORE: 1000,
+
+  SUPER_SPEED: 14,
+  SUPER_TURN_SPEED: 1.5,
+  SUPER_FIRE_COOLDOWN: 1.8,
+  SUPER_RADIUS: 3.5,
+  SUPER_HP: 3,
+  SUPER_SCORE: 3000,
+
+  UFO_SPEED: 25,
+  UFO_RADIUS: 2.5,
+  UFO_HEIGHT: 20,
+  UFO_SCORE: 5000,
+
+  SPAWN_DISTANCE_MIN: 60,
+  SPAWN_DISTANCE_MAX: 100,
+  MAX_ENEMIES: 4,
+};
+
+// AI states
+export const AI_STATE = {
+  SPAWNING: 'SPAWNING',
+  PURSUING: 'PURSUING',
+  FIRING: 'FIRING',
+  RETREATING: 'RETREATING',
+};
+
+// Obstacles
+export const OBSTACLE = {
+  COUNT: 12,
+  PLACE_RADIUS: 50,
+  MIN_SIZE: 3,
+  MAX_SIZE: 6,
+};
+
+// World
+export const WORLD = {
+  GRID_SIZE: 200,
+  GRID_DIVISIONS: 40,
+  MOUNTAIN_RADIUS: 300,
+  MOUNTAIN_COUNT: 60,
+  MOUNTAIN_MIN_HEIGHT: 15,
+  MOUNTAIN_MAX_HEIGHT: 40,
+  VOLCANO_HEIGHT: 55,
+  FOG_DENSITY: 0.004,
+};
+
+// Game states
+export const GAME_STATE = {
+  TITLE: 'TITLE',
+  PLAYING: 'PLAYING',
+  GAME_OVER: 'GAME_OVER',
+  HIGH_SCORE: 'HIGH_SCORE',
+};
+
+// Bloom / post-processing
+export const POST = {
+  BLOOM_STRENGTH: 1.0,
+  BLOOM_RADIUS: 0.4,
+  BLOOM_THRESHOLD: 0.0,
+};
+
+// Radar
+export const RADAR = {
+  RADIUS: 60,
+  RANGE: 120,
+};
+
+// Difficulty
+export const DIFFICULTY = {
+  SUPER_TANK_SCORE: 5000,
+  UFO_SCORE: 10000,
+  BASE_SPAWN_INTERVAL: 5,
+  MIN_SPAWN_INTERVAL: 2,
+  SPAWN_INTERVAL_DECREASE: 0.3,
+};
